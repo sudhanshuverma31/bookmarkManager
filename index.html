@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Bookmark Manager</h1>
+        <form id="bookmark-form">
+            <input type="text" id="site-name" placeholder="Enter bookmark name" required>
+            <input type="url" id="site-url" placeholder="Enter URL" required>
+            <button type="submit" class="btn add-btn">Add Bookmark</button>
+        </form>
+        
+        <div id="bookmarks-container">
+            <!-- Bookmarks will be rendered here -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

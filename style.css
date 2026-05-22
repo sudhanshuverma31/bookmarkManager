@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #fb89dc 0%, #b85bfa 40%, #153cff 100%);
+    padding: 20px;
+}
+
+.container {
+    background: linear-gradient(to right, #fffde6 0%, #ffece4 100%);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 550px;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="url"] {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #888;
+}
+
+.btn {
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    outline: none;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.add-btn {
+    padding: 9px 14px;
+    background-color: #ff7e70;
+    color: white;
+    white-space: nowrap;
+}
+
+.add-btn:hover {
+    background-color: #ff6859;
+}
+
+#bookmarks-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bookmark-item {
+    background: linear-gradient(to right, #ffc9cd 0%, #aee3e2 100%);
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.bookmark-item h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #222;
+}
+
+.visit-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.visit-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.remove-btn {
+    background-color: #ff6b5c;
+    color: white;
+    padding: 6px 14px;
+    margin-top: 2px;
+}
+
+.remove-btn:hover {
+    background-color: #fa5342;
+}
